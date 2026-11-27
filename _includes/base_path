@@ -1,0 +1,2 @@
+{% comment %}Internal links and assets stay on the current origin, including local previews and GitHub Pages project paths. SEO URLs are resolved separately in seo.html.{% endcomment %}
+{% assign base_path = site.baseurl | default: '' %}

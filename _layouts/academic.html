@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<div class="academic-shell" id="main">
+  <aside class="profile" aria-label="Yang Yang's profile">
+    <a class="portrait-link" href="{{ '/' | relative_url }}"><img class="portrait" src="{{ '/images/yang-yang.jpg' | relative_url }}" width="222" height="222" alt="Yang Yang" /></a>
+    <h2>Yang Yang<span class="degree">PhD</span></h2>
+    <p class="profile-role">{{ site.author.bio }}</p>
+    <p class="affiliation">{% if site.author.department %}{{ site.author.department }}<br>{% endif %}{{ site.author.employer }}</p>
+    <p class="location">{{ site.author.location }}</p>
+    <ul class="profile-links">
+      <li><a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a></li>
+      <li><a href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>
+      <li><a href="{{ site.author.orcid }}"><i class="fab fa-orcid" aria-hidden="true"></i> ORCID</a></li>
+    </ul>
+    <div class="profile-note"><span>Research interests</span><p>Interpretable AI for scientific discovery<br>Computational immunology</p></div>
+  </aside>
+  <main class="academic-content" id="content">
+    <header class="academic-header"><p class="eyebrow">{{ page.eyebrow | default: 'Yang Yang · Academic profile' }}</p><h1>{{ page.title }}</h1>{% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}</header>
+    {{ content }}
+  </main>
+</div>

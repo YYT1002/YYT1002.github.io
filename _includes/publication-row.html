@@ -1,0 +1,4 @@
+<article class="publication-row" data-year="{{ include.paper.date | date: '%Y' }}">
+  <span class="publication-year">{{ include.paper.date | date: '%Y' }}</span>
+  <div><h3><a href="{{ include.paper.url | relative_url }}">{{ include.paper.title }}</a></h3><p class="publication-authors">{{ include.paper.authors | escape }}</p><p class="publication-venue">{{ include.paper.venue | escape }}{% if include.paper.volume %}, {{ include.paper.volume }}{% endif %}</p><div class="publication-links"><a href="{{ include.paper.paperurl }}">Publisher</a><a href="{{ include.paper.bibtexurl | relative_url }}" download>BibTeX</a></div></div>
+</article>
