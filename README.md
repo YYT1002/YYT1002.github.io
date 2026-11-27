@@ -29,4 +29,4 @@ bundle exec jekyll serve --host 127.0.0.1
 
 ## Deployment
 
-Pushes to `main` automatically build and deploy using the GitHub Actions workflow in `.github/workflows/jekyll.yml`. Repository Settings → Pages should use GitHub Actions. The workflow sets the production URL and base path from GitHub Pages settings.
+Pushes to `main` automatically build and deploy using the GitHub Actions workflow in `.github/workflows/jekyll.yml`. Repository Settings → Pages should use GitHub Actions. The production URL is configured in `_config.yml`; the workflow takes the base path from GitHub Pages settings.
