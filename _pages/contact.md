@@ -2,20 +2,12 @@
 layout: academic
 permalink: /contact/
 title: "Get in touch"
+hide_eyebrow: true
 ---
 
 ## Email
 
-The best way to contact me is by email.
-
 <p class="contact-email"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
-
-## Affiliation
-
-Assistant Professor  
-{{ site.author.department }}  
-The Chinese University of Hong Kong, Shenzhen  
-Shenzhen, China
 
 ## Prospective students
 
