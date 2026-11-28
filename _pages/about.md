@@ -3,7 +3,7 @@ layout: academic
 permalink: /
 title: "AI for Immunology"
 eyebrow: "Yang Yang · CUHK-Shenzhen"
-description: "Yang Yang's future research connects interpretable and agentic AI, immune digital twins, virtual cells and TCR–pMHC modelling with cancer vaccine design."
+description: "Yang Yang's research directions connect cancer vaccines, TCR–pHLA recognition, multimodal cell modelling, virtual cells and immune digital twins."
 redirect_from:
   - /about/
 ---
@@ -14,33 +14,29 @@ The goal is to use AI to connect molecular immune recognition with the biology o
 </div>
 <div class="actions"><a class="primary-link" href="{{ '/research/' | relative_url }}">Explore research directions</a><a class="text-link" href="{{ '/contact/' | relative_url }}">Get in touch</a></div>
 
-## Cancer vaccines and immune recognition
+## Cancer vaccines and antigen-specific T-cell recognition
 
-I aim to investigate which tumour-derived peptides could serve as neoantigens, how they are presented by major histocompatibility complex (MHC) molecules, and how the resulting peptide–MHC (pMHC) complexes are recognised by T-cell receptors (TCRs). Connecting TCR sequences and three-dimensional structures with peptide, MHC and TCR–pMHC complex structures is a central direction I plan to pursue.
+I aim to investigate the molecular determinants of tumour antigen presentation and T-cell recognition. In particular, I am interested in identifying tumour-specific peptides presented by human leukocyte antigen (HLA) molecules and understanding how these peptide–HLA (pHLA) complexes are recognised by T-cell receptors (TCRs). A central direction will be to integrate TCR sequence and structural information with peptide and HLA features to model the specificity of TCR–pHLA interactions.
 
-I plan to use protein language models, deep geometric learning and structure prediction to analyse TCR sequences, model peptide–MHC and TCR–pMHC complexes, and investigate the molecular features associated with recognition. Combining sequence, structural and cellular evidence in interpretable models would support the discovery and ranking of candidate peptides and neoantigens for cancer vaccine research.
+I plan to combine protein language models, geometric deep learning, structure prediction and large-scale retrieval to model peptide–HLA presentation and TCR–pHLA recognition, and to identify the sequence and structural features that determine binding specificity. Integrating sequence, structure, immune-repertoire and cellular information in interpretable models could support the prioritisation of candidate neoepitopes for experimental validation and cancer vaccine development.
 
-The translational aim is to inform the prioritisation of vaccine candidates and generate experimentally testable hypotheses about antigen recognition, immune receptor specificity and differences in immune responses between individuals.
+The translational goal is to improve the selection of vaccine targets and generate experimentally testable hypotheses about antigen presentation, TCR specificity and inter-individual variation in antitumour immune responses.
 
 ## Understanding cells in their biological context
 
-A second, connected goal is to build an integrated view of cellular identity, state and function. I plan to bring together single-cell RNA-seq, ATAC-seq and CITE-seq with metabolic measurements, cell images, spatial transcriptomics and histology. Biological knowledge and textual descriptions of gene regulation and metabolism, together with clinical information, would provide additional context for interpreting these measurements.
+A second, closely related direction is to understand cellular identity, state and function across molecular, spatial and tissue contexts. I plan to integrate single-cell transcriptomic, chromatin-accessibility and surface-protein measurements with metabolic data, cellular imaging, spatial transcriptomics, histopathology and relevant clinical information. Curated biological knowledge and information derived from the scientific literature can provide additional context for interpreting these data.
 
-AI would provide a way to learn shared representations across these modalities. I aim to develop multimodal and generative models that connect cell states with gene regulatory and metabolic mechanisms, and investigate how cells may respond to perturbations. Interpretability is central: model outputs should lead back to identifiable genes, pathways, molecular interactions and tissue features that can be examined experimentally.
+I aim to develop multimodal and generative models that relate cellular states to gene-regulatory and metabolic programmes and predict responses to defined perturbations. Interpretability will remain central: predictions should be traceable to genes, pathways, molecular interactions and tissue features that can be examined experimentally.
 
-This direction extends from mechanisms within a cell to interactions between cells, the organisation of tissues and organs, and disease in an individual. The aim is to understand how these scales relate to one another and which mechanisms can be investigated experimentally.
+This research will extend from molecular processes within individual cells to cell–cell interactions, tissue organisation and disease phenotypes. Graph-based and spatial learning methods will be used to model cellular neighbourhoods, connect cell states with tissue context and investigate how biological processes operate across these different scales.
 
-Graph-based and spatial AI models would help connect individual cell representations with their tissue neighbourhoods and clinical context. The aim is to build models that explain relationships across biological scales and quantify uncertainty in their predictions.
+## Virtual cells and immune digital twins
 
-## Immune digital twins and virtual cells
-
-A long-term goal is to develop immune digital twins and virtual cell models that connect immune cell states, molecular recognition and responses to perturbations. I aim to explore how these models can be informed by multimodal single-cell data, TCR–pMHC interactions and biological knowledge, then updated as new experimental evidence becomes available.
-
-Multi-agent and agentic AI would help coordinate this work. Specialist agents could bring together single-cell analysis, TCR sequence interpretation, structure prediction and neoantigen prioritisation, while predictive biological models would represent cell states and responses. The aim is to connect these complementary tools in traceable workflows that generate testable hypotheses and inform candidate selection for cancer vaccine research.
+A longer-term goal is to develop virtual-cell models of immune-cell states and perturbation responses, and ultimately patient-specific immune digital twins that can be updated as new molecular, experimental and clinical information becomes available. These models could integrate multimodal single-cell profiles, immune-receptor repertoires, TCR–pHLA recognition, tissue context and prior biological knowledge.
 
 ## Connecting mechanisms with human disease
 
-Cancer is the central disease focus of this future programme. I also aim to study shared and distinct features of immune responses in infectious diseases, including influenza and COVID-19, and in autoimmune diseases. Across these settings, the objective is to connect molecular and cellular mechanisms with differences in disease presentation and treatment response.
+Cancer will be the primary disease focus of this research programme. I also plan to investigate shared and disease-specific immune responses in infectious diseases, as well as autoimmune diseases, including systemic lupus erythematosus (SLE). Across these settings, the goal is to connect molecular recognition, immune-cell states and tissue-level changes with differences in disease progression and response to treatment.
 
 ## Background
 
