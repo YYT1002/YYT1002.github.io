@@ -37,6 +37,14 @@ This multiscale view would connect mechanisms within cells with tissue organisat
 
 I plan to explore graph-based models of cell–cell relationships, spatial models that combine molecular profiles with tissue images, and multimodal models that connect these representations with clinical information. A central challenge is to preserve interpretable links between molecular mechanisms, cellular interactions and patient-level observations as the scale of modelling changes.
 
+## Immune digital twins, virtual cells and agentic AI
+
+A long-term direction is to develop immune digital twins and virtual cell models that connect multimodal measurements of immune cells with molecular recognition and cellular responses. I aim to explore models of how immune cell states change following antigen exposure, regulatory perturbations or changes in the tissue environment. Where suitable data are available, digital twins could be linked to a particular biological state or individual and revised as additional observations become available.
+
+Multi-agent and agentic AI would provide a framework for coordinating specialist models, scientific tools and biological evidence. Planned roles include curating and analysing single-cell data, retrieving relevant knowledge, interpreting TCR sequences, calling peptide–MHC and TCR–pMHC structure prediction tools, and comparing candidate peptides and neoantigens. These agents would organise the analysis and reasoning; predictive cell and molecular models would provide the biological representations and response hypotheses.
+
+The aim is to connect immune cell modelling with TCR–pMHC recognition and cancer vaccine design in an iterative workflow. Agents could help identify disagreements between models, track uncertainty and evidence, propose informative experiments, and incorporate experimental results into subsequent analyses. Computational hypotheses and candidate rankings would be assessed through biological validation as the programme develops.
+
 ## Disease mechanisms and translation
 
 Cancer immunotherapy and cancer vaccines are the primary focus. The broader programme would also address infectious diseases, including influenza and COVID-19, and autoimmune diseases. I am interested in how immune recognition, cell differentiation, gene regulation and metabolism contribute to protective responses, immune dysfunction and variation in disease course.

@@ -3,7 +3,7 @@ layout: academic
 permalink: /
 title: "Interpretable AI for Immunology"
 eyebrow: "Yang Yang · CUHK-Shenzhen"
-description: "Yang Yang develops a research programme in interpretable AI for immunology, connecting cancer vaccines, TCR–pMHC modelling and multimodal single-cell biology."
+description: "Yang Yang's future research connects interpretable and agentic AI, immune digital twins, virtual cells and TCR–pMHC modelling with cancer vaccine design."
 redirect_from:
   - /about/
 ---
@@ -31,6 +31,12 @@ AI would provide a way to learn shared representations across these modalities. 
 This direction extends from mechanisms within a cell to interactions between cells, the organisation of tissues and organs, and disease in an individual. The aim is to understand how these scales relate to one another and which mechanisms can be investigated experimentally.
 
 Graph-based and spatial AI models would help connect individual cell representations with their tissue neighbourhoods and clinical context. The aim is to build models that explain relationships across biological scales and quantify uncertainty in their predictions.
+
+## Immune digital twins and virtual cells
+
+A long-term goal is to develop immune digital twins and virtual cell models that connect immune cell states, molecular recognition and responses to perturbations. I aim to explore how these models can be informed by multimodal single-cell data, TCR–pMHC interactions and biological knowledge, then updated as new experimental evidence becomes available.
+
+Multi-agent and agentic AI would help coordinate this work. Specialist agents could bring together single-cell analysis, TCR sequence interpretation, structure prediction and neoantigen prioritisation, while predictive biological models would represent cell states and responses. The aim is to connect these complementary tools in traceable workflows that generate testable hypotheses and inform candidate selection for cancer vaccine research.
 
 ## Connecting mechanisms with human disease
 
