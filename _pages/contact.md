@@ -12,10 +12,3 @@ hide_eyebrow: true
 ## Prospective students
 
 If you are interested in using AI for cancer immunotherapy and vaccine development, TCR–pMHC modelling, or integrating multimodal data to understand cells and disease across biological scales, please feel free to email me to discuss your research interests and potential supervision opportunities.
-
-<div class="actions"><a class="primary-link" href="mailto:{{ site.author.email }}?subject=Research%20enquiry">Email Yang</a><a class="text-link" href="{{ '/research/' | relative_url }}">Explore research interests</a></div>
-
-## Academic profiles
-
-- [Google Scholar]({{ site.author.googlescholar }})
-- [ORCID]({{ site.author.orcid }})
