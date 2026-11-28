@@ -1,7 +1,7 @@
 ---
 layout: academic
 permalink: /
-title: "Interpretable AI for Immunology"
+title: "AI for Immunology"
 eyebrow: "Yang Yang · CUHK-Shenzhen"
 description: "Yang Yang's future research connects interpretable and agentic AI, immune digital twins, virtual cells and TCR–pMHC modelling with cancer vaccine design."
 redirect_from:
