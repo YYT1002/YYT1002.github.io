@@ -2,6 +2,7 @@
 layout: academic
 permalink: /publications/
 title: "Publications"
+hide_eyebrow: true
 ---
 <p><a href="{{ site.author.googlescholar }}">Google Scholar</a></p>
 <div id="publication-list">{% assign papers = site.publications | sort: 'date' | reverse %}{% for paper in papers %}{% include publication-row.html paper=paper %}{% endfor %}</div>
