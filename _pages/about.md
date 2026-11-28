@@ -1,16 +1,16 @@
 ---
 layout: academic
 permalink: /
-title: "From immune recognition<br> to cancer vaccine design"
+title: "Interpretable AI for Immunology"
 eyebrow: "Yang Yang · CUHK-Shenzhen"
-description: "Yang Yang's future research connects cancer vaccine development, TCR–pMHC recognition and multimodal biology across cells, tissues, organs and individuals."
+description: "Yang Yang develops a research programme in interpretable AI for immunology, connecting cancer vaccines, TCR–pMHC modelling and multimodal single-cell biology."
 redirect_from:
   - /about/
 ---
 <div class="intro" markdown="1">
-I am **Yang Yang**, an **Assistant Professor in the School of Artificial Intelligence at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)**. My future research programme centres on understanding how the immune system recognises disease and how that understanding can inform **cancer immunotherapy and therapeutic cancer vaccine development**.
+I am **Yang Yang**, an **Assistant Professor in the School of Artificial Intelligence at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)**. My future research programme centres on developing **interpretable AI to understand immune recognition and cellular behaviour**, with **cancer immunotherapy and therapeutic cancer vaccine development** as a central translational focus.
 
-The goal is to connect molecular immune recognition with the biology of cells, tissues, organs and individuals, and to bridge computational discovery with experimental validation and clinical application.
+The goal is to use AI to connect molecular immune recognition with the biology of cells, tissues, organs and individuals, and to bridge computational discovery with experimental validation and clinical application.
 </div>
 <div class="actions"><a class="primary-link" href="{{ '/research/' | relative_url }}">Explore research directions</a><a class="text-link" href="{{ '/contact/' | relative_url }}">Get in touch</a></div>
 
@@ -18,13 +18,19 @@ The goal is to connect molecular immune recognition with the biology of cells, t
 
 I aim to investigate which tumour-derived peptides could serve as neoantigens, how they are presented by major histocompatibility complex (MHC) molecules, and how the resulting peptide–MHC (pMHC) complexes are recognised by T-cell receptors (TCRs). Connecting TCR sequences and three-dimensional structures with peptide, MHC and TCR–pMHC complex structures is a central direction I plan to pursue.
 
+I plan to use protein language models, deep geometric learning and structure prediction to analyse TCR sequences, model peptide–MHC and TCR–pMHC complexes, and investigate the molecular features associated with recognition. Combining sequence, structural and cellular evidence in interpretable models would support the discovery and ranking of candidate peptides and neoantigens for cancer vaccine research.
+
 The translational aim is to inform the prioritisation of vaccine candidates and generate experimentally testable hypotheses about antigen recognition, immune receptor specificity and differences in immune responses between individuals.
 
 ## Understanding cells in their biological context
 
 A second, connected goal is to build an integrated view of cellular identity, state and function. I plan to bring together single-cell RNA-seq, ATAC-seq and CITE-seq with metabolic measurements, cell images, spatial transcriptomics and histology. Biological knowledge and textual descriptions of gene regulation and metabolism, together with clinical information, would provide additional context for interpreting these measurements.
 
+AI would provide a way to learn shared representations across these modalities. I aim to develop multimodal and generative models that connect cell states with gene regulatory and metabolic mechanisms, and investigate how cells may respond to perturbations. Interpretability is central: model outputs should lead back to identifiable genes, pathways, molecular interactions and tissue features that can be examined experimentally.
+
 This direction extends from mechanisms within a cell to interactions between cells, the organisation of tissues and organs, and disease in an individual. The aim is to understand how these scales relate to one another and which mechanisms can be investigated experimentally.
+
+Graph-based and spatial AI models would help connect individual cell representations with their tissue neighbourhoods and clinical context. The aim is to build models that explain relationships across biological scales and quantify uncertainty in their predictions.
 
 ## Connecting mechanisms with human disease
 

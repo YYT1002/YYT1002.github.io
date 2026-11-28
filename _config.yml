@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Yang Yang"
 title_separator          : "-"
 name                     : &name "Yang Yang"
-description              : &description "Yang Yang — computational immunology connecting cancer vaccine development, TCR–pMHC recognition and multimodal biology across scales."
+description              : &description "Yang Yang — interpretable AI for immunology, cancer vaccine development, TCR–pMHC modelling and multimodal biology across scales."
 url                      : https://yyt1002.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
