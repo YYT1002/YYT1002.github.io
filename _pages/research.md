@@ -3,7 +3,6 @@ layout: academic
 permalink: /research/
 title: "Research"
 hide_eyebrow: true
-subtitle: "Interpretable AI for cancer vaccines, immune recognition and multimodal biology across scales."
 ---
 
 ## Cancer vaccines and antigen-specific T-cell recognition
