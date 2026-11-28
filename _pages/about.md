@@ -2,7 +2,7 @@
 layout: academic
 permalink: /
 title: "AI for Immunology"
-eyebrow: "Yang Yang · CUHK-Shenzhen"
+hide_eyebrow: true
 description: "Yang Yang's research directions connect cancer vaccines, TCR–pHLA recognition, multimodal cell modelling, virtual cells and immune digital twins."
 redirect_from:
   - /about/
