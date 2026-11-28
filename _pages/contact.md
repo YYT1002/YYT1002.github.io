@@ -2,7 +2,6 @@
 layout: academic
 permalink: /contact/
 title: "Get in touch"
-subtitle: "Research enquiries, collaboration, and supervision."
 ---
 
 ## Email
