@@ -14,4 +14,3 @@ I received my **PhD in Computer Science from the University of New South Wales i
 
 Building on my previous work in data representation, biological network modelling and computational immunology, I aim to investigate how molecular immune recognition gives rise to cellular states, tissue organisation and inter-individual variation in immune responses. My long-term goal is to develop computational models that reveal the mechanisms of tumour antigen recognition and help prioritise neoantigens and immune targets for personalised cancer vaccine design.
 </div>
-<div class="actions"><a class="primary-link" href="{{ '/research/' | relative_url }}">Explore research directions</a><a class="text-link" href="{{ '/contact/' | relative_url }}">Get in touch</a></div>
