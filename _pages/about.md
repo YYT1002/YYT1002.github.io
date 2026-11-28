@@ -12,7 +12,7 @@ I am **Yang Yang**, an **Assistant Professor in the School of Artificial Intelli
 
 I received my **PhD in Computer Science from the University of New South Wales in 2019** and my **bachelor’s degree from Northwestern Polytechnical University in 2014**. Before joining CUHK-Shenzhen, I was a Postdoctoral Research Fellow at the Australian National University and subsequently a Research Fellow and Lecturer at The University of Queensland.
 
-Building on my previous work in data representation, biological networks and collaborative immunology, I aim to connect molecular immune recognition with biological processes across cells, tissues, organs and individuals. The long-term goal is to bridge computational discovery with experimental validation and clinical application. Further details are available on the [Research]({{ '/research/' | relative_url }}) and [Publications]({{ '/publications/' | relative_url }}) pages.
+Building on my previous work in data representation, biological network modelling and computational immunology, I aim to investigate how molecular immune recognition gives rise to cellular states, tissue organisation and inter-individual variation in immune responses. My long-term goal is to develop computational models that generate mechanistically interpretable predictions, support experimental validation, and ultimately inform translational and clinical research.
 </div>
 <div class="actions"><a class="primary-link" href="{{ '/research/' | relative_url }}">Explore research directions</a><a class="text-link" href="{{ '/contact/' | relative_url }}">Get in touch</a></div>
 
