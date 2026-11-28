@@ -8,9 +8,11 @@ redirect_from:
   - /about/
 ---
 <div class="intro" markdown="1">
-I am **Yang Yang**, an **Assistant Professor in the School of Artificial Intelligence at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)**. My future research programme centres on developing **interpretable AI to understand immune recognition and cellular behaviour**, with **cancer immunotherapy and therapeutic cancer vaccine development** as a central translational focus.
+I am **Yang Yang**, an **Assistant Professor in the School of Artificial Intelligence at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)**. My research connects AI and immunology, with a focus on developing **interpretable models of immune recognition and cellular behaviour**. A central translational goal is to inform **cancer immunotherapy and therapeutic cancer vaccine development**.
 
-The goal is to use AI to connect molecular immune recognition with the biology of cells, tissues, organs and individuals, and to bridge computational discovery with experimental validation and clinical application.
+I received my **PhD in Computer Science from the University of New South Wales in 2019** and my **bachelor’s degree from Northwestern Polytechnical University in 2014**. Before joining CUHK-Shenzhen, I was a Postdoctoral Research Fellow at the Australian National University and subsequently a Research Fellow and Lecturer at The University of Queensland.
+
+Building on my previous work in data representation, biological networks and collaborative immunology, I aim to connect molecular immune recognition with biological processes across cells, tissues, organs and individuals. The long-term goal is to bridge computational discovery with experimental validation and clinical application. Further details are available on the [Research]({{ '/research/' | relative_url }}) and [Publications]({{ '/publications/' | relative_url }}) pages.
 </div>
 <div class="actions"><a class="primary-link" href="{{ '/research/' | relative_url }}">Explore research directions</a><a class="text-link" href="{{ '/contact/' | relative_url }}">Get in touch</a></div>
 
@@ -37,9 +39,3 @@ A longer-term goal is to develop virtual-cell models of immune-cell states and p
 ## Connecting mechanisms with human disease
 
 Cancer will be the primary disease focus of this research programme. I also plan to investigate shared and disease-specific immune responses in infectious diseases, as well as autoimmune diseases, including systemic lupus erythematosus (SLE). Across these settings, the goal is to connect molecular recognition, immune-cell states and tissue-level changes with differences in disease progression and response to treatment.
-
-## Background
-
-I received my **PhD in Computer Science from the University of New South Wales in 2019** and my **bachelor’s degree from Northwestern Polytechnical University in 2014**. Before joining CUHK-Shenzhen, I was a Postdoctoral Research Fellow at the Australian National University, and subsequently a Research Fellow and Lecturer at The University of Queensland.
-
-My previous work in data representation, biological networks and collaborative immunology provides a foundation for these directions. Further details are available on the [Research]({{ '/research/' | relative_url }}) and [Publications]({{ '/publications/' | relative_url }}) pages.
