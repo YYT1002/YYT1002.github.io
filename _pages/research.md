@@ -2,38 +2,39 @@
 layout: academic
 permalink: /research/
 title: "Research"
-subtitle: "Interpretable AI for biomedical research, from single-cell data to biological networks."
+subtitle: "Cancer vaccines, immune recognition and multimodal biology across scales."
 ---
 
-My research develops interpretable AI methods for biomedical research, including feature-preserving data analysis, hypergraph-based network inference, and scalable search algorithms.
+My future research programme is motivated by two connected biological problems: understanding immune recognition to inform cancer immunotherapy and vaccine development, and building an integrated understanding of cells in the context of tissues, organs and individuals. The directions below describe the programme I aim to develop.
 
-## FeatureMAP & interpretable representations
+## Cancer vaccine design and TCR–pMHC recognition
 
-FeatureMAP focuses on feature-preserving analysis of single-cell data. My work in dimensionality reduction also includes a study of UMAP in bulk transcriptomics and a perspective on interpreting dimensionality reduction.
+The central translational focus is therapeutic cancer vaccine development. I aim to connect the selection of tumour-derived neoantigen peptides with antigen presentation by major histocompatibility complex (MHC) molecules and recognition of peptide–MHC (pMHC) complexes by T-cell receptors (TCRs).
 
-- [Feature-preserving manifold approximation and projection to analyze single-cell data](https://doi.org/10.1038/s43588-026-00970-6) · Nature Computational Science, 2026
-- [Dimensionality reduction under scrutiny](https://doi.org/10.1038/s43588-022-00383-1) · Nature Computational Science, 2023
-- [Dimensionality reduction by UMAP reinforces sample heterogeneity analysis in bulk transcriptomic data](https://doi.org/10.1016/j.celrep.2021.109442) · Cell Reports, 2021
+Planned questions include how TCR sequence diversity relates to antigen specificity, how the three-dimensional structures of TCRs, peptides and MHC molecules shape their interactions, and how TCR–pMHC complex structures can help explain molecular recognition. A further goal is to connect these molecular observations with immune receptor repertoires and cellular responses.
 
-## Hypergraph learning & gene regulatory networks
+The aim is to support the prioritisation of candidate neoantigens and vaccine targets for experimental investigation. Assessing antigen presentation, TCR recognition and downstream cellular responses as connected questions would help frame testable hypotheses for cancer immunotherapy.
 
-My work on biological networks includes hypergraph-based methods for gene regulatory network inference, connecting geometric deep learning with computational biology.
+## An integrated understanding of cells
 
-- [Inferring gene regulatory networks by hypergraph generative model](https://doi.org/10.1016/j.crmeth.2025.101026) · Cell Reports Methods, 2025
+I aim to understand how gene regulation, molecular state, metabolism and cellular morphology together describe a cell's identity and behaviour. This requires connecting measurements that capture different aspects of the same biological process.
 
-## Scalable search algorithms
+The planned scope includes single-cell RNA sequencing (RNA-seq) for gene expression, ATAC-seq for chromatin accessibility, and CITE-seq for joint measurements of transcripts and surface proteins. Metabolic and metabolomic measurements, cell images and immune receptor sequences would add complementary information about cellular function and diversity.
 
-My research also includes algorithms for containment similarity search and selectivity estimation, with work published in Data Science and Engineering and presented at ICDE and DASFAA.
+I also plan to integrate biological knowledge and text: descriptions of gene regulatory mechanisms, metabolic processes and cell states, alongside clinical narratives and other patient information where available. The objective is to relate quantitative measurements to biological meaning and disease context.
 
-- [GB-KMV: an augmented KMV sketch for approximate containment similarity search](https://doi.org/10.1109/icde.2019.00048) · ICDE, 2019
-- [Selectivity estimation on set containment search](https://doi.org/10.1007/978-3-030-18576-3_20) · DASFAA, 2019
-- [Selectivity estimation on set containment search](https://doi.org/10.1007/s41019-019-00104-1) · Data Science and Engineering, 2019
+## From cells to tissues, organs and individuals
 
-## Collaborative biomedical research
+Spatial transcriptomics and histology are important parts of this future direction. I aim to link molecular and cellular measurements with cell location, tissue architecture and interactions between neighbouring cells, then investigate how these local processes relate to organ function and an individual's disease.
 
-I have contributed to collaborative studies on T cells, immune responses, and cancer biology, including work published in Nature, Nature Immunology, and Nature Communications.
+This multiscale view would connect mechanisms within cells with tissue organisation, organ-level changes and clinical phenotypes. A key objective is to identify explanations for differences between individuals that can be examined through experiments and clinical collaboration.
 
-- [Lipid metabolism drives dietary effects on T cell ferroptosis and immunity](https://doi.org/10.1038/s41586-026-10193-4) · Nature, 2026
-- [Selenium–GPX4 axis protects follicular helper T cells from ferroptosis](https://doi.org/10.1038/s41590-021-00996-0) · Nature Immunology, 2021
-- [Granzyme K+CD8+ T cells interact with fibroblasts to promote neutrophilic inflammation in nasal polyps](https://doi.org/10.1038/s41467-024-54685-1) · Nature Communications, 2024
+## Disease mechanisms and translation
 
+Cancer immunotherapy and cancer vaccines are the primary focus. The broader programme would also address infectious diseases, including influenza and COVID-19, and autoimmune diseases. I am interested in how immune recognition, cell differentiation, gene regulation and metabolism contribute to protective responses, immune dysfunction and variation in disease course.
+
+Interpretable AI, manifold learning, deep geometric learning, multimodal integration and scalable algorithms would serve these biological questions. The long-term goal is to connect computational hypotheses with experimental validation and, through clinical collaboration, explore their relevance to patient stratification, vaccine design and treatment response.
+
+## Foundations in previous work
+
+My published work provides methodological and biological foundations for this future programme. It includes [FeatureMAP for feature-preserving analysis of single-cell data](https://doi.org/10.1038/s43588-026-00970-6), [hypergraph-based gene regulatory network inference](https://doi.org/10.1016/j.crmeth.2025.101026), and [UMAP for analysing transcriptomic heterogeneity](https://doi.org/10.1016/j.celrep.2021.109442), alongside contributions to collaborative immunology studies. The [Publications page]({{ '/publications/' | relative_url }}) contains the publication record.

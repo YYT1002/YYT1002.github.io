@@ -20,7 +20,7 @@ Shenzhen, China
 
 ## Prospective students
 
-If you are interested in interpretable AI for biomedical research, particularly in computational immunology or single-cell data analysis, please feel free to email me to discuss your research interests and potential supervision opportunities.
+If you are interested in cancer immunotherapy and vaccine development, TCR–pMHC recognition, or integrating multimodal data to understand cells and disease across biological scales, please feel free to email me to discuss your research interests and potential supervision opportunities.
 
 <div class="actions"><a class="primary-link" href="mailto:{{ site.author.email }}?subject=Research%20enquiry">Email Yang</a><a class="text-link" href="{{ '/research/' | relative_url }}">Explore research interests</a></div>
 
