@@ -10,7 +10,7 @@ redirect_from:
 <div class="intro" markdown="1">
 I am **Yang Yang**, an **Assistant Professor in the School of Artificial Intelligence at The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)**. My research connects AI and immunology, with a focus on developing **interpretable models of immune recognition and cellular behaviour**. A central translational goal is to inform **cancer immunotherapy and therapeutic cancer vaccine development**.
 
-I received my **PhD in Computer Science from the University of New South Wales in 2019** and my **bachelor’s degree from Northwestern Polytechnical University in 2014**. Before joining CUHK-Shenzhen, I was a Postdoctoral Research Fellow at the Australian National University and subsequently a Research Fellow and Lecturer at The University of Queensland.
+I received my **PhD in Computer Science and Engineering from the University of New South Wales in 2019** and my **Bachelor of Mathematics and Applied Mathematics from Northwestern Polytechnical University in 2014**. Before joining CUHK-Shenzhen, I was a Postdoctoral Research Fellow at the Australian National University and subsequently a Research Fellow and Lecturer at The University of Queensland.
 
 Building on my previous work in data representation, biological network modelling and computational immunology, I aim to investigate how molecular immune recognition gives rise to cellular states, tissue organisation and inter-individual variation in immune responses. My long-term goal is to develop computational models that reveal the mechanisms of tumour antigen recognition and help prioritise neoantigens and immune targets for personalised cancer vaccine design.
 </div>
